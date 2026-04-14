@@ -93,6 +93,7 @@ Funding = "https://github.com/yt-dlp/yt-dlp/blob/master/Collaborators.md#collabo
 
 [project.scripts]
 yt-dlp = "yt_dlp:main"
+yt-dlp-web = "yt_dlp.webapp:main"
 
 [project.entry-points.pyinstaller40]
 hook-dirs = "yt_dlp.__pyinstaller:get_hook_dirs"
